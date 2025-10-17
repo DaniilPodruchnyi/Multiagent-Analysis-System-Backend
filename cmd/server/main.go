@@ -29,7 +29,9 @@ func main() {
 	toolRegistry.Register(tools.NewMathAddTool())
 	toolRegistry.Register(tools.NewMathMultiplyTool())
 	toolRegistry.Register(tools.NewChatTool())
+	toolRegistry.Register(tools.NewProjectAnalyzerTool(""))
 	toolRegistry.Register(tools.NewDockerfileAnalyzerTool(""))
+	toolRegistry.Register(tools.NewJenkinsAnalyzerTool(""))
 
 	log.Printf("Зарегистрировано инструментов: %d", toolRegistry.Count())
 

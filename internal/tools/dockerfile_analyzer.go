@@ -26,7 +26,7 @@ func (t *DockerfileAnalyzerTool) Name() string {
 }
 
 func (t *DockerfileAnalyzerTool) Description() string {
-	return "Анализирует безопасность Dockerfile. Может работать двумя способами: 1) Анализировать Dockerfile из GitHub репозитория по ссылке, 2) Анализировать содержимое Dockerfile, переданное текстом. Используй когда пользователь просит проанализировать Dockerfile или проверить безопасность контейнеров."
+	return "Анализирует ТОЛЬКО Dockerfile на безопасность. Используй когда пользователь ЯВНО просит проанализировать Dockerfile, docker контейнеры или docker образы. Не используй для общих запросов типа 'проанализируй проект'."
 }
 
 func (t *DockerfileAnalyzerTool) GetDefinition() api.Tool {

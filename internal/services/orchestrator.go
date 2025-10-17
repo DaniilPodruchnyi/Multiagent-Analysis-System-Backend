@@ -19,7 +19,9 @@ const (
 
 // Инструменты, которые возвращают готовый длинный ответ
 var directResponseTools = map[string]bool{
+	"project_analyzer":    true,
 	"dockerfile_analyzer": true,
+	"jenkins_analyzer":    true,
 }
 
 type Orchestrator struct {
